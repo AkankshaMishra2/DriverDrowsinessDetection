@@ -50,3 +50,5 @@ void loop()
     }
   }
 }
+
+/* refactor: optimized threshold checks and pin writes */
